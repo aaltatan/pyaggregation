@@ -1,3 +1,7 @@
+---
+title: One-pass aggregation and group-by reports in Python
+---
+
 # pyaggregation
 
 **Summaries over collections, computed in one pass.**
