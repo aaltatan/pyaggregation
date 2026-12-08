@@ -1,5 +1,7 @@
 # pyaggregation
 
+![pyaggregation banner](https://raw.githubusercontent.com/aaltatan/pyaggregation/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/pyaggregation/>**
 
 Summaries over collections, computed in one pass. Composable with `&`, groupable by any key,
