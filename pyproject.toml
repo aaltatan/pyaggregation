@@ -1,12 +1,12 @@
 [project]
 name = "pyaggregation"
-version = "0.1.0"
+version = "0.1.1"
 description = "Summaries over collections in one pass: total(salary) & count(where=is_manager()), definable as JSON."
 readme = "README.md"
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
-license = "GPL-3.0-only"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
     "pyvocabulary>=0.1.4",

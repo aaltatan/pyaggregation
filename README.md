@@ -638,4 +638,4 @@ See [`docs/DESIGN.md`](docs/DESIGN.md) for the decisions behind the API and
 
 ## License
 
-GPL-3.0-only.
+MIT. See [LICENSE](LICENSE).
